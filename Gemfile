@@ -17,7 +17,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # === Frontend (Inertia + React) ===
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 gem "vite_rails"
 
 # === Authentication & Authorization ===
@@ -58,7 +58,7 @@ gem "tzinfo-data", platforms: %i[windows jruby]
 
 group :development, :test do
   gem "debug", platforms: %i[mri windows], require: "debug/prelude"
-  gem "rspec-rails", "~> 8.0"
+  gem "rspec-rails", "~> 8.1"
   gem "factory_bot_rails"
   gem "faker"
   gem "rubocop-rails-omakase", require: false
